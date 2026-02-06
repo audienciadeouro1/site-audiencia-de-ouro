@@ -37,7 +37,7 @@ export const Navbar: React.FC = () => {
           <a href="#servicos-criativo" className="text-gray-300 hover:text-gold transition-colors text-sm font-medium tracking-wide">PRODUÇÃO</a>
           <a href="#servicos-ia" className="text-gray-300 hover:text-gold transition-colors text-sm font-medium tracking-wide">IA</a>
           <a href="#resultados" className="text-gray-300 hover:text-gold transition-colors text-sm font-medium tracking-wide">RESULTADOS</a>
-          <Button variant="primary" className="!py-2 !px-6 text-sm">
+          <Button variant="primary" className="!py-2 !px-6 text-sm" href="https://wa.me/" external>
             Consultoria Gratuita
           </Button>
         </div>
@@ -59,7 +59,7 @@ export const Navbar: React.FC = () => {
           <a href="#servicos-criativo" onClick={() => setIsMobileMenuOpen(false)} className="text-white hover:text-gold">PRODUÇÃO</a>
           <a href="#servicos-ia" onClick={() => setIsMobileMenuOpen(false)} className="text-white hover:text-gold">IA</a>
           <a href="#resultados" onClick={() => setIsMobileMenuOpen(false)} className="text-white hover:text-gold">RESULTADOS</a>
-          <Button variant="primary" className="w-full">
+          <Button variant="primary" className="w-full" href="https://wa.me/" external onClick={() => setIsMobileMenuOpen(false)}>
             Consultoria Gratuita
           </Button>
         </div>
